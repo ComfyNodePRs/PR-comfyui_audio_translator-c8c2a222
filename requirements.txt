@@ -1,0 +1,5 @@
+pyannote.audio
+openai-whisper
+transformers
+numpy
+imageio-ffmpeg
